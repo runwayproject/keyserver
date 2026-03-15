@@ -1,2 +1,2 @@
 # Passport
-Optional server that can distribute KeyPackages
+Passport is an optional KeyPackage server for the Runway protocol. Its goal is to provide a simple way for clients to publish their KeyPackages and retrieve the KeyPackages of other clients. 
